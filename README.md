@@ -2,7 +2,7 @@
 
 ## About
 
-Matt’s fantasy football agent for his 12-team Sleeper league: draft prep before the season in `../frank`, the weekly report during it here.
+Matt’s fantasy football agent for his two leagues, a 12-team league on Sleeper and a 10-team league on Yahoo: draft prep before the season in `../frank`, the weekly report during it here.
 
 ## Name
 

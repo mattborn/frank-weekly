@@ -19,7 +19,7 @@ No phases defined, yet
 11. Week 8 ✓
 12. 2027 draft strategy ✓
 13. Frank’s AGENTS.md
-14. Week 9
+14. Weeks 9–12
 
 ### Backlog
 
@@ -34,3 +34,4 @@ No phases defined, yet
 - Injury report card, ruled out October 30
 - Clever stashes
 - Preseason outliers in Frank’s draft strategy
+- Circle of parity: a loop where every team beat the next, the one with the largest margin of victory, from November 18
